@@ -1,3 +1,17 @@
+**0、Java version:** 
+
+Free app supports JAR files compiled with:
+* Java 17 or earlier versions (fully supported, no ad required)
+* Java 21 (supported after watching an ad)
+
+JAR files compiled with Java 22 or any higher version are not supported and will cause the app to crash.
+
+Pro app supports JAR files compiled with:
+* Java 25 or earlier versions (fully supported, no ad required)
+
+JAR files compiled with Java 26 or any higher version are not supported and will cause the app to crash.
+
+
 **1、Run .jar**
 
 The effect of this app is the same as the command below:
