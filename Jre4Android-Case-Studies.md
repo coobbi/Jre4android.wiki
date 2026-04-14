@@ -26,11 +26,6 @@ This page collects those cases into one place.
 
 Virgo is a classic Java desktop-style program for meteor scatter and sky visualization. On Android, it demonstrates that Jre4Android can handle a relatively complex Swing-style UI with panels, charts, controls, and custom drawing.
 
-**Why it matters**
-- Shows multi-panel scientific UI running on a phone
-- Demonstrates mouse-style interaction and desktop-like layout
-- Good example of a specialized legacy Java tool becoming mobile
-
 **Screenshot**
 
 ![virgo](https://github.com/user-attachments/assets/493b315a-de57-4ba4-ae6b-3c53d5a9e676)
@@ -45,11 +40,6 @@ Virgo is a classic Java desktop-style program for meteor scatter and sky visuali
 
 Logisim-evolution can run on Android through Jre4Android. This is one of the strongest examples because it is a widely recognized Java application used for digital circuit design, teaching, and experimentation.
 
-**Why it matters**
-- Strong proof that non-trivial desktop Java tools can run on Android
-- Valuable for students, teachers, and hardware learners
-- Shows menus, sidebars, design canvas, and editing workflow on mobile
-
 **Screenshot**
 
 ![logisim](https://github.com/user-attachments/assets/cae9f88f-83fc-4a5d-b906-b6148bae4924)
@@ -61,11 +51,6 @@ Logisim-evolution can run on Android through Jre4Android. This is one of the str
 **Project:** <https://github.com/8085simulator/8085simulator.github.io?tab=readme-ov-file>
 
 The 8085 Simulator is another example of a traditional Java educational desktop application running on Android. It includes registers, tables, panels, and simulation controls, which makes it a good showcase for classic Swing UI compatibility.
-
-**Why it matters**
-- Useful for students learning 8085 architecture and assembly concepts
-- Shows form-heavy educational desktop UI working on Android
-- Reinforces the value of Jre4Android for academic software portability
 
 **Screenshot**
 
@@ -80,11 +65,6 @@ The 8085 Simulator is another example of a traditional Java educational desktop 
 
 I have always been a huge fan of PhET’s classic interactive science simulations, especially the old Java `.jar` versions. Jre4Android makes it possible to run these simulations more easily on Android devices, which is especially useful for students and educators.
 
-**Why it matters**
-- Great for education and classroom-style use cases
-- Makes classic Java learning tools mobile and portable
-- A strong example of practical Java-on-Android value beyond simple utilities
-
 **Screenshot**
 
 ![phetsims](https://github.com/user-attachments/assets/a4d7c6e3-ce0b-4c65-b443-7134afe74a4a)
@@ -97,11 +77,6 @@ I have always been a huge fan of PhET’s classic interactive science simulation
 **Project:** <https://jflap.org>
 
 JFLAP is a well-known educational program for formal languages and automata theory. It supports experiments with finite automata, pushdown automata, grammars, parsing, Turing machines, and more. Running JFLAP on Android shows that advanced academic Java tools can become portable.
-
-**Why it matters**
-- Excellent case for CS education
-- Shows a niche but high-value Java academic program on mobile
-- Useful for students studying compiler theory, automata, and formal languages
 
 **Screenshot**
 
@@ -116,11 +91,6 @@ JFLAP is a well-known educational program for formal languages and automata theo
 
 3D-XplorMath is a mathematical visualization program. This case is important because it highlights custom graphics rendering and mathematical interaction inside a classic Java desktop application.
 
-**Why it matters**
-- Shows mathematical visualization software on Android
-- Demonstrates graphics-oriented Java applications beyond standard forms and menus
-- Expands the scope of what users think Android can run
-
 **Screenshot**
 
 ![3dxplomath](https://github.com/user-attachments/assets/98e9b9bd-d14c-469a-85de-d87695f56d0b)
@@ -133,11 +103,6 @@ JFLAP is a well-known educational program for formal languages and automata theo
 **Website:** <https://hodoku.sourceforge.net/en/index.php>
 
 HoDoKu is a powerful Sudoku helper and trainer that is well known on desktop. With Jre4Android, it can also run on Android devices. This makes a sophisticated desktop puzzle tool portable and convenient for puzzle fans.
-
-**Why it matters**
-- Shows that practical hobby software can run on Android too
-- Includes rich interface elements, hint systems, and puzzle analysis tools
-- Helps demonstrate that Jre4Android is not only for developers or students
 
 **Screenshot**
 
@@ -152,11 +117,6 @@ HoDoKu is a powerful Sudoku helper and trainer that is well known on desktop. Wi
 
 Stendhal is a Java-based game, and it can run on Android by using Jre4Android. This is an especially interesting case because it moves beyond tools and simulations into actual Java gaming.
 
-**Why it matters**
-- Shows that Jre4Android is not limited to utilities
-- Demonstrates interactive Java game compatibility on Android
-- Strong showcase for retro Java gaming potential
-
 **Screenshot**
 
 ![stend](https://github.com/user-attachments/assets/dc6b338a-c859-46fc-9bcb-d23025589503)
@@ -169,11 +129,6 @@ Stendhal is a Java-based game, and it can run on Android by using Jre4Android. T
 **Project:** <https://github.com/EduMIPS64/edumips64/tree/v1.3.0>
 
 EduMIPS64 is a MIPS64 processor simulator used for education. Seeing it run on Android through Jre4Android is a strong example of classic academic Java software working on mobile devices.
-
-**Why it matters**
-- Great showcase for engineering and architecture students
-- Demonstrates large, panel-heavy Java applications on Android
-- Strengthens the educational positioning of Jre4Android
 
 **Screenshot**
 
