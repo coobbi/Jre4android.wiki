@@ -1,4 +1,3 @@
-# Jre4Android Case Studies
 
 > Real examples of classic Java desktop programs and `.jar` applications running on Android phones with **Jre4Android**.
 
@@ -34,7 +33,8 @@ Virgo is a classic Java desktop-style program for meteor scatter and sky visuali
 
 **Screenshot**
 
-![Virgo running on Android](images/virgo.jpeg)
+![virgo](https://github.com/user-attachments/assets/493b315a-de57-4ba4-ae6b-3c53d5a9e676)
+
 
 ---
 
@@ -52,8 +52,7 @@ Logisim-evolution can run on Android through Jre4Android. This is one of the str
 
 **Screenshot**
 
-![Logisim-evolution running on Android](images/logisim.jpeg)
-
+![logisim](https://github.com/user-attachments/assets/cae9f88f-83fc-4a5d-b906-b6148bae4924)
 ---
 
 ## 3. 8085 Simulator
@@ -70,7 +69,7 @@ The 8085 Simulator is another example of a traditional Java educational desktop 
 
 **Screenshot**
 
-![8085 Simulator running on Android](images/8085simulator.jpeg)
+![8085simulator](https://github.com/user-attachments/assets/2955660a-b1ae-4afa-80a8-ef5c18e65d74)
 
 ---
 
@@ -88,7 +87,7 @@ I have always been a huge fan of PhET’s classic interactive science simulation
 
 **Screenshot**
 
-![PhET simulation running on Android](images/phetsims.jpeg)
+![phetsims](https://github.com/user-attachments/assets/a4d7c6e3-ce0b-4c65-b443-7134afe74a4a)
 
 ---
 
@@ -106,7 +105,7 @@ JFLAP is a well-known educational program for formal languages and automata theo
 
 **Screenshot**
 
-![JFLAP running on Android](images/jflap.jpeg)
+![jflap](https://github.com/user-attachments/assets/5f8231d3-276f-4954-85ca-0700bae83690)
 
 ---
 
@@ -124,7 +123,7 @@ JFLAP is a well-known educational program for formal languages and automata theo
 
 **Screenshot**
 
-![3D-XplorMath running on Android](images/3dxplomath.jpeg)
+![3dxplomath](https://github.com/user-attachments/assets/98e9b9bd-d14c-469a-85de-d87695f56d0b)
 
 ---
 
@@ -142,7 +141,7 @@ HoDoKu is a powerful Sudoku helper and trainer that is well known on desktop. Wi
 
 **Screenshot**
 
-![HoDoKu running on Android](images/hodoku.jpeg)
+![hodoku](https://github.com/user-attachments/assets/17ee6cd8-efd3-485b-95ba-b9db4e89618a)
 
 ---
 
@@ -160,7 +159,7 @@ Stendhal is a Java-based game, and it can run on Android by using Jre4Android. T
 
 **Screenshot**
 
-![Stendhal running on Android](images/stend.jpeg)
+![stend](https://github.com/user-attachments/assets/dc6b338a-c859-46fc-9bcb-d23025589503)
 
 ---
 
@@ -178,7 +177,7 @@ EduMIPS64 is a MIPS64 processor simulator used for education. Seeing it run on A
 
 **Screenshot**
 
-![EduMIPS64 running on Android](images/64.jpeg)
+![64](https://github.com/user-attachments/assets/59c0484e-0cb9-4b4a-ab8b-053cd733fff1)
 
 ---
 
