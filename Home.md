@@ -261,33 +261,128 @@ To do this:
 
 
 ## Test and verify the supported jar
-#### Hello world!
-This is a simple program that will print 'Hello jdk!!!' to the terminal.
+
+### Supported JAR Test Cases
+
+Below are some sample JAR files that have been tested successfully in **Jre4Android**.  
+They demonstrate support for terminal programs, interactive input/output, local networking, and Swing GUI applications.
+
+---
+
+## Console Applications
+
+### 1. Hello World
+A simple program that prints `Hello jdk!!!` in the terminal.
+
+**Download:**  
 [Hello.jar](https://github.com/coobbi/JavaStudy/raw/main/java/Hello/Hello.jar)
 
-#### HttpServerDemo
-This is a simple http server program, after run the jar, then enter http://localhost:8080 in the browser, you will see the result
+**Expected result:**  
+> Hello jdk!!!
+
+![18631776213940_ pic](https://github.com/user-attachments/assets/37ef61e3-71f4-4048-90a7-8f7ecb350dd9)
+
+
+---
+
+### 2. HttpServerDemo
+A simple HTTP server example.
+
+After running the JAR, open the following address in your phone browser:
+
+`http://localhost:8080`
+
+**Download:**  
 [HttpServerDemo.jar](https://github.com/coobbi/JavaStudy/raw/main/java/HttpServerDemo/HttpServerDemo.jar)
 
-#### PrintTriangle
-This will print triangle on the terminal
+**Expected result:**  
+The local web server starts successfully, and the browser can access the demo page.
+
+![18651776213945_ pic](https://github.com/user-attachments/assets/dfdd9e17-44bf-49dc-abb6-ac438572d5cc)
+
+---
+
+### 3. PrintTriangle
+A simple console program that prints a triangle pattern in the terminal.
+
+**Download:**  
 [PrintTriangle.jar](https://github.com/coobbi/JavaStudy/raw/main/java/PrintTriangle/PrintTriangle.jar)
 
-#### IpAndHostName
-This will print local ip and host name on the terminal
+**Expected result:**  
+Prints a triangle made of `*` characters.
+
+![18661776213948_ pic](https://github.com/user-attachments/assets/e6d55770-8a5f-4a56-a6c3-4b0226dd1a16)
+
+---
+
+### 4. IpAndHostName
+Displays the local host address and host name in the terminal.
+
+**Download:**  
 [IpAndHostName.jar](https://github.com/coobbi/JavaStudy/raw/main/java/IpAndHostName/IpAndHostName.jar)
 
-#### PrintGoogleHeader
-This will print https://www.google.com header on the terminal
+**Expected result:**  
+> Local HostAddress: 127.0.0.1  
+> Local host name: localhost
+
+
+![18671776213951_ pic](https://github.com/user-attachments/assets/539b4f7b-71dd-4aac-b4b0-1b975219dc9c)
+
+---
+
+### 5. PrintGoogleHeader
+Fetches and prints the HTTP response headers from `https://www.google.com`.
+
+**Download:**  
 [PrintGoogleHeader.jar](https://github.com/coobbi/JavaStudy/raw/main/java/PrintGoogleHeader/PrintGoogleHeader.jar)
 
-#### BufferedReaderExample
-This will print input value on the terminal
+**Expected result:**  
+Prints HTTP header information in the terminal.
+
+![18681776213955_ pic](https://github.com/user-attachments/assets/982e1400-447e-4e80-a5fb-22848743e0c6)
+
+
+---
+
+### 6. BufferedReaderExample
+A simple interactive console example that reads user input and prints it back.
+
+**Download:**  
 [BufferedReaderExample.jar](https://github.com/coobbi/JavaStudy/raw/main/java/BufferedReaderExample/BufferedReaderExample.jar)
 
-#### HelloworldSwing.jar
-This is a simple swing program.
+**Expected result:**  
+The app accepts typed input and echoes it in the terminal.
+
+![18691776213958_ pic](https://github.com/user-attachments/assets/54d985b6-60b8-4410-bd0a-b2a5e2d9e576)
+
+
+---
+
+## Swing GUI Applications
+
+### 7. HelloWorldSwing
+A minimal Swing desktop GUI example.
+
+**Download:**  
 [HelloWorldSwing.jar](https://github.com/coobbi/JavaStudy/raw/main/java/HelloWorldSwing/HelloWorldSwing.jar)
 
-#### logisim-evolution
+**Expected result:**  
+A small Swing window opens successfully on Android.
+
+![18641776213942_ pic](https://github.com/user-attachments/assets/9db34fac-1e97-4a1e-a7ba-d7aea310455f)
+
+
+---
+
+### 8. Logisim Evolution
+A more advanced Swing application used for digital logic design and simulation.
+
+**Download:**  
 [logisim-evolution-3.8.0-all.jar](https://github.com/logisim-evolution/logisim-evolution/releases/download/v3.8.0/logisim-evolution-3.8.0-all.jar)
+
+**Expected result:**  
+The full desktop-style Swing UI runs on Android, including menus, toolbars, panels, and interactive editing.
+
+![18701776213962_ pic](https://github.com/user-attachments/assets/978f3df8-3d26-4a33-b709-08524238cd70)
+
+---
